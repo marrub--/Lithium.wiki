@@ -1,4 +1,2 @@
 Welcome to the Lithium wiki!
-
-Here's some useful shit:
-* [[CVars]]
+There's nothing here right now.
